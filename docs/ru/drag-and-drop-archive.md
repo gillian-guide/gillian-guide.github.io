@@ -39,7 +39,7 @@ Liberty Drag-and-Drop (ранее - Готовый архив, также изв
     Лично я предпочитаю для первого, ванильного прохождения архив для Complete Edition, а архив Vanilla+ - для перепрохождения, т.к. он значительно меняет баланс и геймплей. Учтите, что Vanilla+ немного требовательнее по железу.
 
 === "Faithful Complete Edition (1.2.0.59)"
-    Последний раз обновлено: **[23.11.2026 (хотфикс)](#_8)**
+    Последний раз обновлено: **[24.12.2026](#_8)**
 
     !!! warning ""
         - **Эта сборка НЕ обеспечивает наилучшую производительность - и скорее всего значительно ухудшит ее - цель, в первую очередь, создать лучший ванильный-плюс опыт игры.** Если вы только хотите лучшую производительность - начинайте моддинг вручную.
@@ -48,7 +48,7 @@ Liberty Drag-and-Drop (ранее - Готовый архив, также изв
         - Если используете Linux, пропустите шаги 3-6, [примените параметры запуска вручную](additional-setup.md#_2) и [установите `d3dx9_43` в Wineprefix GTA IV](essential-modding/fusionfix.md#ff-linux). Я бы также порекомендовал использовать [Proton-GE](https://github.com/GloriousEggroll/proton-ge-custom/releases) (можно установить с помощью [ProtonUp-Qt](https://davidotek.github.io/protonup-qt/)) для улучшения стабильности и получения возможности слушать Independence FM.
         - Чтобы убрать Rockstar Games Launcher, можно установить [RGLess](additional-setup.md#rockstar-games-launcher-complete-edition-12059)
 
-    1. [Скачайте архив](https://www.mediafire.com/file/gso4eu3fno7kyyo/1.2_archive.7z/file) ([зеркало](https://buzzheavier.com/zv038kq1i2d8)) (5.4GB, SHA512: ~`08229e7a12781757710b58ff9aff2126e6e52dc84e6953797c63f4d8eaa231029ecb34ae12e05ca6346a69bff8d421d37cb9fd0d183a3eb54205ea76a0b7f5d8`~).
+    1. [Скачайте архив](https://www.mediafire.com/file/q4qk8egwsjhmcfd/1.2_archive.7z/file) (зеркало временно недоступно) (5.3GB, SHA512: ~`bd578c9a431d8ffbc83c5bc2407d6455c2ec502f0d9eba125a1fdd768f949a1a2253c2632aa2567b9c333ee09b5269c71bceae721efb07e0e93a67478d929706`~).
     1. Распакуйте :material-zip-box:`1.2 archive.7z` в папку с игрой (та, в которой :material-file:`GTAIV.exe`).
     2. Запустите :material-file-download:`GTAIVSetupUtility.exe`. В связи с распространенной путаницей, я должен уточнить, что это просто надежный метод установки DXVK и настройка параметров запуска - утилита **не** обязателеньна для функциональности сборки.
     3. Нажмите `Открыть...` (`Open...`), выберите ту же папку с игрой.
@@ -69,7 +69,7 @@ Liberty Drag-and-Drop (ранее - Готовый архив, также изв
     !!! info "Обновление"
         Если вы обновляете сборку, сначала удалите папку :material-folder: ==update== и удалите все :material-file:`.asi` файлы (но не трогайте остальные) из папки :material-folder: ==plugins==.
 === "Vanilla+ (1.0.8.0)"
-    Последний раз обновлено: **[23.11.2026 (хотфикс)](#_8)**
+    Последний раз обновлено: **[24.12.2026](#_8)**
 
     !!! warning ""
         - **Эта сборка НЕ обеспечивает наилучшую производительность - и скорее всего значительно ухудшит ее - цель, в первую очередь, создать лучший ванильный-плюс опыт игры.** Если вы только хотите лучшую производительность - начинайте моддинг вручную.
@@ -77,7 +77,7 @@ Liberty Drag-and-Drop (ранее - Готовый архив, также изв
         - Не выполняйте даунгрейд самостоятельно. В архив уже входит даунгрейдер. **Архив должен ставиться исключительно на чистую копию игры.**
         - Если используете Linux, пропустите шаги 3-5, [примените параметры запуска вручную](additional-setup.md#_2) и [установите `d3dx9_43` в Wineprefix GTA IV](essential-modding/fusionfix.md#ff-linux). Дополнительно, просмотрите [Заставляем ScriptHookDotNet и IV-SDK .NET работать на Linux](resources/mod-dependencies.md#scripthookdotnet-iv-sdk-net-linux) (или удалите файлы и папки начинающиеся на `IVSDKDotNet`, что отключит Project Thunder и Liberty Tweaks). Я бы также порекомендовал использовать [Proton-GE](https://github.com/GloriousEggroll/proton-ge-custom/releases) (можно установить с помощью [ProtonUp-Qt](https://davidotek.github.io/protonup-qt/)) для улучшения стабильности и получения возможности слушать Independence FM.
 
-    1. [Скачайте архив](https://www.mediafire.com/file/1zl2qkagyvtvlf4/1.0_archive.7z/file) ([зеркало](https://buzzheavier.com/hzahe9njqoep)) (5.4GB, SHA512: ~`95137b241ea84ce7d3b4707bbfc9b23ec0a68045be7b25038405306a85dbfc9303b067a04931517b003f29082797a33099df1bff884384ef397439e66df95f49`~).
+    1. [Скачайте архив](https://www.mediafire.com/file/5alzgk1aetcyptk/1.0_archive.7z/file) (зеркало временно недоступно) (5.3GB, SHA512: ~`c323855c3ca87ebe71451498186eba56acebb26c58c7071c96a41d9151ae0bf234db46e3869c3186c1e7e95ddbac8097a0505a50395b49f5b6d0c63e6b92021e`~).
     2. Распакуйте :material-zip-box:`1.0 archive.7z` в папку с игрой (та, в которой :material-file:`GTAIV.exe`).
     3. Запустите :material-file-download:`GTAIVSetupUtilityWPF.exe`. Вам возможно потребуется установить [.NET 6 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-6.0.32-windows-x64-installer). В связи с распространенной путаницей, я должен уточнить, что это просто надежный метод установки DXVK и настройка параметров запуска - утилита **не** обязателеньна для функциональности сборки.
     3. Нажмите `Открыть...` (`Open...`), выберите ту же папку с игрой.
@@ -131,8 +131,8 @@ Liberty Drag-and-Drop (ранее - Готовый архив, также изв
 | :-: | :------------: | :----: |
 | [Radio Downgrader~23.05.2025~](https://github.com/Tomasak/GTA-Downgraders/releases/iv-latest) | Tomasak и другие | Простой даунгрейдер радио.<br>Использованный аддон: [Restored original TBoGT Menu Vocals](https://www.nexusmods.com/gta4/mods/234/?tab=files&category=archived).</br> |
 | [FusionFix~5.1.2~](https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix/) | ThirteenAG, Fusion Team и другие | Самый главный мод: он включает в себя кучу исправлений, улучшений, новые настройки а также выступает в качестве модлоадера. |
-| [Various Fixes~2.4~](https://gtaforums.com/topic/975211-various-fixes/) | Attramet и другие | Крупный сборник фиксов разного характера - в основном, кривые текстуры карты. |
-| [Trilogy Characters Fixes~custom~](https://gtaforums.com/topic/927583-grand-theft-auto-iv-and-episodes-from-liberty-city-characters-fixes/) | TheYoshiPunch, (Japan) GTA Love и другие | Исправляет несоответствие персонажей между основной GTA IV и EFLC. Использованные фанатские аддоны: модели из Various Fixes, [Mitch The Cop TLAD Model от Pingwinek1234](https://www.nexusmods.com/gta4/mods/963), [Johnny K Eye Color V~1.2~ от nipahtard](https://www.nexusmods.com/gta4/mods/1110), [Brucie Kibbutz TBoGT Model for IV от nipahtard](https://www.nexusmods.com/gta4/mods/988), [Eugene Reaper and Triad 1 Fix от Pingwinek1234](https://www.nexusmods.com/gta4/mods/1469) и множество других отдельных исправлений и оптимизаций от Pingwinek1234 |
+| [Various Fixes~2.5~](https://gtaforums.com/topic/975211-various-fixes/) | Attramet и другие | Крупный сборник фиксов разного характера - в основном, кривые текстуры карты. |
+| [Trilogy Characters Fixes~custom~](https://gtaforums.com/topic/927583-grand-theft-auto-iv-and-episodes-from-liberty-city-characters-fixes/) | TheYoshiPunch, (Japan) GTA Love и другие | Исправляет несоответствие персонажей между основной GTA IV и EFLC. Использованные фанатские аддоны: модели из Various Fixes, [Mitch The Cop TLAD Model от Pingwinek1234](https://www.nexusmods.com/gta4/mods/963), [Johnny K Eye Color V~1.3~ от nipahtard](https://www.nexusmods.com/gta4/mods/1110), [Brucie Kibbutz TBoGT Model for IV от nipahtard](https://www.nexusmods.com/gta4/mods/988), [Eugene Reaper and Triad 1 Fix от Pingwinek1234](https://www.nexusmods.com/gta4/mods/1469) и множество других отдельных исправлений и оптимизаций от Pingwinek1234 |
 | [EFLC Vehicle Addon Pack For GTA IV~1.2~](https://gtaforums.com/topic/972433-eflc-vehicle-addon-pack-for-gta-iv-with-proper-audio-and-naming/) | 7urbo1ag | **ВКЛЮЧЕНЫ ТОЛЬКО АДДОНЫ, МАШИНЫ НЕ ДОБАВЛЯЮТСЯ**: Направлено на дополнительное исправление несоответствия между основной GTA IV и EFLC. Использованы: Fixed Infernus Exit Animations, Correct Extras on Gracie's Fetzler in 'Blog This...', Fixed ZombieB Colors in 'Was it Worth It' |
 | [DLSS-IV~1.1.1~](https://www.nexusmods.com/gta4/mods/1430) | Chunk | Добавляет в GTA IV DLSS, FSR и HDR, которые на голову выше встроенных в игру решений сглаживания. Использован аддон Better Cables. |
 | [SISCO~1.0.8~](https://www.nexusmods.com/gta4/mods/1453) | Chunk | Снижает количество проблем со стримингом, если не убирает их вовсе, а также повышает общие лимиты игры. |
@@ -144,56 +144,56 @@ Liberty Drag-and-Drop (ранее - Готовый архив, также изв
 | [Better Procedural Grass~2.6~](https://www.nexusmods.com/gta4/mods/1489) | mehraanakbarii | Улучшает модели процедурной травы, чтобы они выглядели менее криво и низкокачественно. |
 | [Restored Graffiti~08.11.2026~](https://gtaforums.com/topic/1005785-restored-graffiti/) | Attramet | Восстанавливает граффити, которые были полностью вырезаны из фильного состояния игры. |
 | [More Visible Interiors~2.0~](https://gtaforums.com/topic/974099-more-visible-interiors/) | Attramet | Делает интерьер более заметными снаружи, хотя имеет недостаток в виде появления интерьеров на глазах. |
-| [Miscellaneous LOD Fixes~1.6.1~](https://www.nexusmods.com/gta4/mods/1580?tab=description) | quarterstogo2 | Исправляет некоторые LODы, которые не совпадают между IV и EFLC или в целом имеют проблемы. |
-| [Statue of Happiness LOD Fix](https://www.nexusmods.com/gta4/mods/1756) | mehraanakbarii | Исправляет LOD Статуи Свободы. |
+| [Statue of Happiness LOD Fix~1.0~](https://www.nexusmods.com/gta4/mods/1756) | mehraanakbarii | Исправляет LOD Статуи Свободы. |
 | [Niko's Appearance Overhaul~2.0b~](https://www.nexusmods.com/gta4/mods/961?tab=posts) | ColbyDash | Исправления и улучшения текстур Нико без каких-либо изменений не в духе оригинала. |
-| [Redone Fingerless Gloves](https://www.gtainside.com/gta4/skins/new-look-model/192441-redone-fingerless-gloves-for-niko) | BrynnaDaRosa | Исправленная модель и меш перчаток без пальцев. |
+| [Redone Fingerless Gloves~19.11.2023~](https://www.gtainside.com/gta4/skins/new-look-model/192441-redone-fingerless-gloves-for-niko) | BrynnaDaRosa | Исправленная модель и меш перчаток без пальцев. |
 | [Higher Resolution Miscellaneous Pack~3.1~](https://www.nexusmods.com/gta4/mods/357/) | Ash_735 | Улучшает качество текстур мелких объектов. |
 | [Project Glass~10.06.2026~](https://discord.gg/gZvZmFt2p7) | DayL | Добавляет cubemap-отражения туда, где раньше было тупо прозрачное стекло. |
 | [Vehicle Pack~2.4~](https://www.nexusmods.com/gta4/mods/282?tab=files) | Ash_735 | Улучшает качество текстур всего транспорта в игре. Некоторые текстуры апскейлнуты, некоторые взяты из Max Payne 3 и GTA V. |
-| [LibertyCityPlates~1.2.6.4b~](https://www.nexusmods.com/gta4/mods/875?tab=description) | Ash_735 | Делает номерной знак уникальным для каждой машины. |
-| [Fixed License Plates Pack](https://www.gtainside.com/gta4/cars/other/149220-fixed-license-plate-pack-v1-3/) | Thundersmacker | Добавляет номерные знаки машинам, у которых их почему-то нет. Дополнительно использован [Turismo With A License Plate by Miles Dipperion](https://www.gtainside.com/gta4/cars/other/189783-turismo-with-a-license-plate). |
+| [LibertyCityPlates~1.2.6.4c~](https://www.nexusmods.com/gta4/mods/875?tab=description) | Ash_735 | Делает номерной знак уникальным для каждой машины. |
+| [Fixed License Plates Pack~1.3~](https://www.gtainside.com/gta4/cars/other/149220-fixed-license-plate-pack-v1-3/) | Thundersmacker | Добавляет номерные знаки машинам, у которых их почему-то нет. Дополнительно использован [Turismo With A License Plate by Miles Dipperion](https://www.gtainside.com/gta4/cars/other/189783-turismo-with-a-license-plate). |
 | [Resized Blista Compact~1.2~](https://www.gtainside.de/en/gta4/cars/188730-resized-blista-compact/) | Thundersmacker | Уменьшение размера Blista Compact для соответствия реальному аналогу (Honda CR-X). |
 | [Potential Grim~15.01.2024~](https://gtaforums.com/topic/945227-iveflc-potential-grim/) | Lord Criminal | Добавляет больше разнообразия педов, исправляет некоторые особенности поведения педов и добавляет прогрессивные отношения между бандами. Использованный фанатский аддон: [Optimized biker textures from Hardcore Lost MC от B Dawg](https://gtaforums.com/topic/945227-iveflc-potential-grim/?do=findComment&comment=1072426693). |
-| [Broker Bridge and Electric Wires Appearance Fix](https://www.gtainside.com/en/gta4/mods/214695-broker-bridge-and-electric-wires-appearance-fix/) | yarrabandi | Улучшенные шейдеры для моста Брокер. |
+| [Broker Bridge and Electric Wires Appearance Fix~30.01.2026~](https://www.gtainside.com/en/gta4/mods/214695-broker-bridge-and-electric-wires-appearance-fix/) | yarrabandi | Улучшенные шейдеры для моста Брокер. |
 | [New game parameters for transport and traffic~2.4.2~](https://www.nexusmods.com/gta4/mods/616?tab=description) | Ushan27 | Увеличивает и улучшает разнообразие транспорта и педов в разных регионах. |
 | [Fidelity Popcycle~1.0~](https://www.nexusmods.com/gta4/mods/405?tab=description) | Chunk | Замена popcycle в духе оригинала который делает жизнь в городе более разнообразной и реалистичной. |
-| [Bullet Penetration - Minimal Edition](https://gtaforums.com/topic/989496-bullet-penetration/) | Internet Rob | Позволяет пулям пробивать стекла так, как с лобовыми стеклами. |
-| [No Way on the Subway Continuity Fix](https://www.nexusmods.com/gta4/mods/1502) | nipahtard | Исправляет нестыковку с TLAD |
-| [Escuela of the Sleep](https://www.nexusmods.com/gta4/mods/507?tab=description) | ServalEd | Делает миссию 'Эскуэла улиц' быстрее, выкинув ПДД из головы водителя. |
+| [Bullet Penetration - Minimal Edition~1.0~](https://gtaforums.com/topic/989496-bullet-penetration/) | Internet Rob | Позволяет пулям пробивать стекла так, как с лобовыми стеклами. |
+| [No Way on the Subway Continuity Fix~1.3~](https://www.nexusmods.com/gta4/mods/1502) | nipahtard | Исправляет нестыковку с TLAD |
+| [Escuela of the Sleep~1.0~](https://www.nexusmods.com/gta4/mods/507?tab=description) | ServalEd | Делает миссию 'Эскуэла улиц' быстрее, выкинув ПДД из головы водителя. |
 | [Clean Getaway - Destination Fix](https://gtaforums.com/topic/989680-attramets-workshop/page/3/#comment-1072596471) | Attramet | Изменяет назначение в миссии 'Чистое бегство' на то, что указано в диалоге. |
-| [Fusion Rain Droplets~19.11.2026~](https://github.com/ThirteenAG/FusionRainDroplets/releases/tag/gtaiv) | ThirteenAG | Добавляет на экран красивые капельки воды. </br>==Можно отключить, удалив файлы `GTAIV.FusionRainDroplets`.==</br> |
+| [Fusion Rain Droplets~23.12.2026~](https://github.com/ThirteenAG/FusionRainDroplets/releases/tag/gtaiv) | ThirteenAG | Добавляет на экран красивые капельки воды. </br>==Можно отключить, удалив файлы `GTAIV.FusionRainDroplets`.==</br> |
 | [Props Restoration~11.11.2026~](https://gtaforums.com/topic/1004764-props-restoration/) | Attramet | Ввостанавливает пре-релизные, бета и неиспользованые пропы на карту. |
-| [Beta-Inspired Bank of Liberty](https://gtaforums.com/topic/1002675-interior-mod-beta-inspired-bank-of-liberty/) | Scott1 | Ввостанавливает интерьер Банка Либерти до состояния, которое можно было увидеть в Трейлере 1 (главная деталь - у здания теперь есть купол на потолке). |
-| [Artwork Joni](https://www.nexusmods.com/gta4/mods/975) | BrynnaDaRosa | Модель Джони (не путать с Джонни) переделанная для сходства с ее 2д артом, т.к. игровая модель ужасная. [Текстуры из Characters Fixes добавлены Pingwinek1234'ом](https://discord.com/channels/1129805289307242577/1494424154097586206/1541387694398246992). |
+| [Beta-Inspired Bank of Liberty~1.0~](https://gtaforums.com/topic/1002675-interior-mod-beta-inspired-bank-of-liberty/) | Scott1 | Ввостанавливает интерьер Банка Либерти до состояния, которое можно было увидеть в Трейлере 1 (главная деталь - у здания теперь есть купол на потолке). |
+| [Artwork Joni~1.0~](https://www.nexusmods.com/gta4/mods/975) | BrynnaDaRosa | Модель Джони (не путать с Джонни) переделанная для сходства с ее 2д артом, т.к. игровая модель ужасная. [Текстуры из Characters Fixes добавлены Pingwinek1234'ом](https://discord.com/channels/1129805289307242577/1494424154097586206/1541387694398246992). |
 | [Dodgy Doc - Higher Quality](https://gtaforums.com/topic/974798-donnits-bakery/) | donnits | Улучшает текстуры мутного доктора в миссии "Имейте сердце". [Текстуры из Characters Fixes добавлены Pingwinek1234'ом](https://discord.com/channels/1129805289307242577/1494424154097586206/1541456029353508904). |
-| [High Quality Pigeons](https://www.gtainside.de/gta4/mods/166924-high-quality-pigeons/) | Supreme Dear Leader | Улучшает модель и качество текстуры голубей. [Оптимизированные текстуры от Pingwinek1234](https://discord.com/channels/1129805289307242577/1494424154097586206/1538872350928408737). |
-| [Player Outfit Texture Fixes](https://gtaforums.com/topic/925011-player-outfit-texture-fixes) | B Dawg | Исправляет зеленоватые текстуры на некоторых моделях персонажей. Включен [патч от Pingwinek1234](https://discord.com/channels/1129805289307242577/1548364567199875174) который заменяет текстуры Black Modo Jacket Map Prop и одной рубашки, и [доп. патч от Pingwinek1234](https://discord.com/channels/1129805289307242577/1494424154097586206/1548369285519507586) который применяет эти улучшения к Characters Fixes |
+| [High Quality Pigeons~13.07.2021~](https://www.gtainside.de/gta4/mods/166924-high-quality-pigeons/) | Supreme Dear Leader | Улучшает модель и качество текстуры голубей. [Оптимизированные текстуры от Pingwinek1234](https://discord.com/channels/1129805289307242577/1494424154097586206/1538872350928408737), а риггинг исправлен мной. |
+| [Player Outfit Texture Fixes~27.10.2019~](https://gtaforums.com/topic/925011-player-outfit-texture-fixes) | B Dawg | Исправляет зеленоватые текстуры на некоторых моделях персонажей. Включен [патч от Pingwinek1234](https://discord.com/channels/1129805289307242577/1548364567199875174) который заменяет текстуры Black Modo Jacket Map Prop и одной рубашки, и [доп. патч от Pingwinek1234](https://discord.com/channels/1129805289307242577/1494424154097586206/1548369285519507586) который применяет эти улучшения к Characters Fixes |
 | [Remove Luis Texture Compression (Greening)~1.5~](https://www.nexusmods.com/gta4/mods/1401?tab=description) | lettersandnumb192, B Dawg | Исправляет зеленоватые текстуры Луиса. |
-| [Story Characters Variety Animations~21.10.2026~](https://www.gtainside.com/gta4/skins/new-look-model/221653-story-characters-variety-animations) | f_y_street_02 | Добавляет уникальные анимации к сюжетным персонажам для избавления от монотонности. Оба доп. патча применены. |
-| [Restored Motorcycle Helmets](https://www.nexusmods.com/gta4/mods/1006?file_id=2604) | Attramet | Ввостанавливает вырезанные мотошлема. [Соедененные файлы с Project Glass и Characters Fixes от Pingwinek1234](https://discord.com/channels/1129805289307242577/1494424154097586206/1539243333136683099). |
-| [Track Jackets Fix](https://www.nexusmods.com/gta4/mods/773) | Niikowo | Исправляет тени на спортивной курте для соответсвия зеленой куртке. |
-| [Improved Spyde Jacket](https://www.gtainside.com/en/gta4/skins/213587-improved-spyde-jacket/) | Lukakion | Улучшает модель спортивной куртки для большей полигональности и исправляет карту нормалей. |
-| [Puffer Jacket Logo](https://www.nexusmods.com/gta4/mods/542) | erwasabo | Добавляет недостающего логотипа Puffer на одну из желеток. |
-| [No More Hand Seams for Niko](https://www.gtainside.com/en/gta4/skins/192418-no-more-hand-seams-for-niko/) | BrynnaDaRosa | Исправляет проблемы с текстурой руки Нико. Использованные аддоны: [TBoGT Niko In-Game Hands Fix](https://discord.com/channels/452421215076876288/461150059552178176/1535212054997241896), [TLAD Niko In-Game Hands Fix](https://discord.com/channels/1129805289307242577/1494424154097586206/1538900507618451587); оба от Pingwinek1234 |
+| [Story Characters Variety Animations~07.11.2026~](https://www.gtainside.com/gta4/skins/new-look-model/221653-story-characters-variety-animations) | f_y_street_02 | Добавляет уникальные анимации к сюжетным персонажам для избавления от монотонности. Оба доп. патча применены. |
+| [Restored Motorcycle Helmets~1.0~](https://www.nexusmods.com/gta4/mods/1006?file_id=2604) | Attramet | Ввостанавливает вырезанные мотошлема. [Соедененные файлы с Project Glass и Characters Fixes от Pingwinek1234](https://discord.com/channels/1129805289307242577/1494424154097586206/1539243333136683099). |
+| [Track Jackets Fix~1.1~](https://www.nexusmods.com/gta4/mods/773) | Niikowo | Исправляет тени на спортивной курте для соответсвия зеленой куртке. |
+| [Improved Spyde Jacket~19.12.2025~](https://www.gtainside.com/en/gta4/skins/213587-improved-spyde-jacket/) | Lukakion | Улучшает модель спортивной куртки для большей полигональности и исправляет карту нормалей. |
+| [Puffer Jacket Logo~1.0~](https://www.nexusmods.com/gta4/mods/542) | erwasabo | Добавляет недостающего логотипа Puffer на одну из желеток. |
+| [No More Hand Seams for Niko~18.11.2023~](https://www.gtainside.com/en/gta4/skins/192418-no-more-hand-seams-for-niko/) | BrynnaDaRosa | Исправляет проблемы с текстурой руки Нико. Использованные аддоны: [TBoGT Niko In-Game Hands Fix](https://discord.com/channels/452421215076876288/461150059552178176/1535212054997241896), [TLAD Niko In-Game Hands Fix](https://discord.com/channels/1129805289307242577/1494424154097586206/1538900507618451587); оба от Pingwinek1234 |
 | [Johnny's Hand Seams Fix~2.0~](https://www.nexusmods.com/gta4/mods/1315) | nipahtard | Исправляет швы на текстуре рук модели Джонни. Применено к модели для катсцен Pingwinek1234. |
-| [Johnny K pants fix~1.1~](https://www.nexusmods.com/gta4/mods/1464) | nipahtard | Исправляет небольшое пересечение полигонов при анимации прыжка в TLAD. |
-| [Ray Boccino Shirt Fix](https://www.nexusmods.com/gta4/mods/959) | DeathWrench | Исправляет плохие текстуры Рэй Боччино. |
-| [Fixed Suit Display in Perseus](https://gtaforums.com/topic/984565-iv-fixed-suit-display-in-perseus/) | _ys | Исправление некорректного костюма в Perseus, т.к. вы покупаете костюм, отличный от отображаемого. |
-| [Clothing Props Fix Overhaul](https://www.nexusmods.com/gta4/mods/1354) | Pingwinek1234 | Исправляет и убирает большинство бета-остатков, спрятанных в пропах, и заменяет их финальными моделями. |
-| [Schottler Parked Vehicles Fix](https://www.moddb.com/mods/schottler-parked-vehicles-fix) | Callistonian | Исправляет неправильно припаркованные автомоболи в районе Шоттлер. |
-| [Plane Flight Path Improvements](https://www.gtagaming.com/plane-flight-path-improvements-f33591.html) | C4PT41N BOMB4RD | Делает пути полёта самолетов более реалистичными. |
-| [IV Bikers in Episodes voice sets fix](https://gtaforums.com/topic/992050-iv-bikers-in-episodes-voice-sets-fix/) | B Dawg | Исправление голосовых линий байкеров из IV в EFLC. |
+| [Johnny K pants fix~1.2~](https://www.nexusmods.com/gta4/mods/1464) | nipahtard | Исправляет небольшое пересечение полигонов при анимации прыжка в TLAD. |
+| [Ray Boccino Shirt Fix~1.2~](https://www.nexusmods.com/gta4/mods/959) | DeathWrench | Исправляет плохие текстуры Рэй Боччино. |
+| [Fixed Suit Display in Perseus~07.08.2022~](https://gtaforums.com/topic/984565-iv-fixed-suit-display-in-perseus/) | _ys | Исправление некорректного костюма в Perseus, т.к. вы покупаете костюм, отличный от отображаемого. |
+| [Clothing Props Fix Overhaul~1.1~](https://www.nexusmods.com/gta4/mods/1354) | Pingwinek1234 | Исправляет и убирает большинство бета-остатков, спрятанных в пропах, и заменяет их финальными моделями. |
+| [Schottler Parked Vehicles Fix~01.07.2025~](https://www.moddb.com/mods/schottler-parked-vehicles-fix) | Callistonian | Исправляет неправильно припаркованные автомоболи в районе Шоттлер. |
+| [Plane Flight Path Improvements~10.07.2016~](https://www.gtagaming.com/plane-flight-path-improvements-f33591.html) | C4PT41N BOMB4RD | Делает пути полёта самолетов более реалистичными. |
+| [IV Bikers in Episodes voice sets fix~01.09.2024~](https://gtaforums.com/topic/992050-iv-bikers-in-episodes-voice-sets-fix/) | B Dawg | Исправление голосовых линий байкеров из IV в EFLC. |
 | [Pistol UV map fix](https://discord.com/channels/452421215076876288/461150059552178176/1561930593766215770) | gooberboiuwu | Исправляет UV-развертку и прицел (iron sight) модели пистолета. |
 | [Liberty Ferry Terminal - Waiting Room Sign Fix](https://gtaforums.com/topic/974798-donnits-bakery/) | donnits | Исправление сломанной UV-карты на текстуре знака "Waiting Room". |
 | [Sugar Chomps - Separate Signs](https://gtaforums.com/topic/974798-donnits-bakery/) | donnits | Редактирует UV-карту знака, чтобы включить в его неиспользуемую текстуру. |
 | [Replaced Esperanto by Roman's Taxi in Cab Depot](https://gtaforums.com/topic/989680-attramets-workshop/) | Attramet | Заменяет Esperanto возле оффиса Романа на его же такси. |
-| [Reduced Traffic Screech (Audio Tweak)](https://gtaforums.com/topic/990400-reduced-traffic-screech-audio-tweak/) | GladiTek | Изменяет уровень шума транспорта в Algonquinе, чтобы он соответствовал реальному уровню, который можно обычно услышать на Times Square. |
-| [Stevie Car Theft Photo-Fixes](https://www.gtainside.com/en/gta4/mods/212547-stevie-car-theft-photo-fixes/) | AXL163 | Переделывает некоторые фото угона автомобилей для Стиви для соответствия релизному/модифицированному виду игры и транспорта. |
+| [Reduced Traffic Screech (Audio Tweak)~14.05.2023~](https://gtaforums.com/topic/990400-reduced-traffic-screech-audio-tweak/) | GladiTek | Изменяет уровень шума транспорта в Algonquinе, чтобы он соответствовал реальному уровню, который можно обычно услышать на Times Square. |
+| [Stevie Car Theft Photo-Fixes~08.11.2025~](https://www.gtainside.com/en/gta4/mods/212547-stevie-car-theft-photo-fixes/) | AXL163 | Переделывает некоторые фото угона автомобилей для Стиви для соответствия релизному/модифицированному виду игры и транспорта. |
+| [Stevie Initial SMS Fix](https://discord.com/channels/1129805289307242577/1494424154097586206/1585476756658323506) | Gillian | Исправлена проблема, при которой, если телефон был в режиме сна в момент, когда должно было прийти первое SMS от Стиви, оно не приходило никогда. |
 | [Better Tree LODs](https://discord.com/channels/693286101686812722/1551212072711225345/1551212560999522326) | nidzo | Улучшенные LOD-биллборды деревьев - переходы между ними стали менее заметными. |
 | [Menu Art Fix](https://drive.google.com/file/d/1g1AtEBNV2ElitGECGBD14Y0EsDN6XXR_/view?usp=drive_link) | _ys | Исправляет фоны с низким разрешением в меню EFLC. |
 | [GTA V's fxdecals](https://gtaforums.com/topic/974798-donnits-bakery/) | donnits | Изменяет некоторые декали на точно такие же, но в высшем разрешении, из GTA V. |
-| [TBoGT timecyc with DoF and Bloom](https://gtaforums.com/topic/934545-fusion-fix/page/149/#comment-1072589037) | Magic_Al | Включает Глубину резкости и Свечение в TBoGT (которые отключены по дизайну Rockstar). |
+| [TBoGT timecyc with DoF and Bloom~15.09.2025~](https://gtaforums.com/topic/934545-fusion-fix/page/149/#comment-1072589037) | Magic_Al | Включает Глубину резкости и Свечение в TBoGT (которые отключены по дизайну Rockstar). |
 | [Consistent Pump Shotgun](https://drive.google.com/file/d/1AaYVYhaRVW9pA5dzTcsAEj_EgjeV2ST5/view?usp=sharing) | Haxogone, я, Ash_735 | Небольшое смещение файлов, чтобы использовать геймплейную и проп-модель помпового дробовика из TLAD в IV и TBoGT. |
 | Увеличенные LODы в `visualSettings.dat` | Gillian | Изменяет некоторые значения файла `visualSettings.dat`, чтобы сделать LODы идентичными до GTA V. |
 | [Higher Res Radio Logos In-Game](https://gtaforums.com/topic/887527-ash_735s-workshop/?do=findComment&comment=1071559765) и [Higher Res Radio Logos Menu](https://gtaforums.com/topic/887527-ash_735s-workshop/?do=findComment&comment=1071512871) | Ash_735 | Повышает качество иконок радио на интерфейсе, так как они сильно не соответствуют другим частям интерфейса. |
@@ -269,6 +269,11 @@ Liberty Drag-and-Drop (ранее - Готовый архив, также изв
 
 === "Faithful Complete Edition (1.2.0.59)"
     !!! info "Последняя версия"
+        - 24.12.2026
+            - Обновлены Various Fixes, Johnny K Eye Color V, LibertyCityPlates, Fusion Rain Droplets, Story Characters Variety Animations и Johnny K pants fix.
+            - Miscellaneous LOD Fixes удален, так как теперь он является частью Various Fixes.
+            - Исправлен риггинг High Quality Pigeons.
+    ??? quote "Старые изменения"
         - 23.11.2026 ([хотфикс](https://discord.com/channels/1129805289307242577/1131636134376644759/1574340720993509396))
             - Обновлен Setup Utility
             - Значение VehicleBudget в FusionFix немного повышено
@@ -290,7 +295,6 @@ Liberty Drag-and-Drop (ранее - Готовый архив, также изв
                 - Созданы патчи совместимости для последних версий Restored Peds и Johnny's hand seams fix соответственно.
                 - Исправлена пустая модель пистолета.
                 - Исправлен Юджин в катсценах.
-    ??? quote "Старые изменения"
         - 02.11.2026 (хотфикс)
             - [Хотфикс](https://discord.com/channels/1129805289307242577/1131636134376644759/1566949078200352888) включает:
                 - Обновлены Xbox Rain Droplets, DLSS-IV, Console Select Menu (кастомная сборка для исправления вылетов), New game parameters for transport and traffic, Resized Blista Compact, Setup Utility.
@@ -576,6 +580,11 @@ Liberty Drag-and-Drop (ранее - Готовый архив, также изв
             - Архив создан.
 === "Vanilla+ (1.0.8.0)"
     !!! info "Последняя версия"
+        - 24.12.2026
+            - Обновлены Various Fixes, Johnny K Eye Color V, LibertyCityPlates, Fusion Rain Droplets, Story Characters Variety Animations, Johnny K pants fix и Liberty Tweaks.
+            - Miscellaneous LOD Fixes удален, так как теперь он является частью Various Fixes.
+            - Исправлен риггинг High Quality Pigeons.
+    ??? quote "Старые изменения"
         - 23.11.2026 ([хотфикс](https://discord.com/channels/1129805289307242577/1131636134376644759/1574340720993509396))
             - Обновлены Setup Utility и OpenPreCEPatch (исправляет проблему в Clean Getaway и других миссиях)
             - Значение VehicleBudget в FusionFix немного повышено
@@ -596,7 +605,6 @@ Liberty Drag-and-Drop (ранее - Готовый архив, также изв
                 - Созданы патчи совместимости для последних версий Restored Peds и Johnny's hand seams fix соответственно.
                 - Исправлена пустая модель пистолета.
                 - Исправлен Юджин в катсценах.
-    ??? quote "Старые изменения"
         - 02.11.2026 (хотфикс)
             - [Хотфикс](https://discord.com/channels/1129805289307242577/1131636134376644759/1566949078200352888) включает:
                 - Обновлены Xbox Rain Droplets, DLSS-IV, New game parameters for transport and traffic, Resized Blista Compact, Setup Utility.
